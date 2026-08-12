@@ -32,7 +32,7 @@ function Form() {
   return (
     <div>
       <div>
-        <label>SSN</label>
+        <label>Social Security Number</label>
         <input value={ssn} onChange={handleSSNChange} />
       </div>
       <div>
